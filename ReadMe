@@ -1,0 +1,9 @@
+This program takes a message and demonstrates symmetric and asymmetric encryption.
+Importing the crytography package gives access to the encryption libraries. The message initially
+is encrypted with only a singular key using fernet class. The message is encoded in bytes and a fernet
+object is created to encrypt and decrypt the message.
+The program then demonstrates asymmetric encryption by creating an rsa object to return a private key object
+and then a it's public key counterpart. Then program then serializes the public and private keys to turn them
+into readable PEM format follow by encrypting and decrypting using the object's built-methods. The OAEP class is
+used as a padding object as a security measure to structure, add randomness, and hash the data.
+
